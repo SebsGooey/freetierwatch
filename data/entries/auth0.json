@@ -1,0 +1,28 @@
+{
+  "slug": "auth0",
+  "name": "Auth0",
+  "category": "auth",
+  "website_url": "https://auth0.com",
+  "free_tier": [
+    { "limit_name": "Monthly active users (MAUs)", "limit_value": "25,000" },
+    { "limit_name": "Social connections", "limit_value": "Unlimited" },
+    { "limit_name": "Organizations", "limit_value": "5" },
+    { "limit_name": "Enterprise connections", "limit_value": "1" },
+    { "limit_name": "Custom domains", "limit_value": "1 (credit card verification required)" },
+    { "limit_name": "Actions + Forms", "limit_value": "5" },
+    { "limit_name": "Log retention", "limit_value": "1 day" },
+    { "limit_name": "Tenants", "limit_value": "1" }
+  ],
+  "source_url": "https://auth0.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2024-09-24",
+      "change": "Free plan raised to 25,000 monthly active users, adding passwordless authentication, unlimited social and Okta connections, and custom domain support.",
+      "source_url": "https://www.okta.com/newsroom/press-releases/auth0-takes-free-for-developers-to-a-new-level-with-more-users-more/"
+    }
+  ],
+  "tags": ["free-tier-active", "no-credit-card"],
+  "one_liner": "Authentication and authorization platform (part of Okta) for adding login, SSO, and identity management to applications.",
+  "notes": "No credit card is needed to sign up, but the free plan's custom domain requires credit card verification. Free plan includes community support only, with 3 admins/contributors maximum."
+}

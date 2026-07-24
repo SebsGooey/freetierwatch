@@ -1,0 +1,19 @@
+{
+  "slug": "koyeb",
+  "name": "Koyeb",
+  "category": "hosting",
+  "website_url": "https://www.koyeb.com",
+  "free_tier": [
+    { "limit_name": "Free web service", "limit_value": "One per organization" },
+    { "limit_name": "Free instance size", "limit_value": "512 MB RAM, 0.1 vCPU, 2 GB SSD" },
+    { "limit_name": "Regions", "limit_value": "Frankfurt or Washington, D.C. only" },
+    { "limit_name": "Idle behavior", "limit_value": "Scales down to zero after 1 hour without traffic" },
+    { "limit_name": "Free Postgres", "limit_value": "0.25 vCPU, 1 GB RAM, 1 GB storage; 5 free compute hours/month" }
+  ],
+  "source_url": "https://www.koyeb.com/docs/faqs/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-restricted", "sleeps-on-idle", "credit-card-required"],
+  "one_liner": "Serverless platform for deploying apps, APIs, and databases on global infrastructure; every organization includes one free web service instance.",
+  "notes": "A credit card is required at signup ('We require a credit card to prevent fraud and abuse', per the pricing FAQ). Free Instances can't be used as Worker Services, can't use Volumes for persistent storage, and can't have custom Scaling configurations (per koyeb.com/docs/reference/instances). The FAQ notes the $5.50 credit provided during the 2022-2023 public preview has been discontinued. Free Postgres details are from koyeb.com/pricing; paid plans listed there are Pro ($29/month) and Scale ($299/month)."
+}

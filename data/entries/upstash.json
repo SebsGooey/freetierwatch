@@ -1,0 +1,23 @@
+{
+  "slug": "upstash",
+  "name": "Upstash Redis",
+  "category": "database",
+  "website_url": "https://upstash.com",
+  "free_tier": [
+    { "limit_name": "Data size", "limit_value": "256 MB" },
+    { "limit_name": "Commands", "limit_value": "500,000/month" },
+    { "limit_name": "Bandwidth", "limit_value": "10 GB/month" },
+    { "limit_name": "Databases", "limit_value": "1" }
+  ],
+  "source_url": "https://upstash.com/pricing/redis",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2025-03-11",
+      "change": "Upstash announced new Redis pricing: the free tier changed from 10,000 commands/day to 500,000 commands/month, and new fixed-price plans were introduced starting at $10/month for 250 MB.",
+      "source_url": "https://upstash.com/blog/redis-new-pricing"
+    }
+  ],
+  "tags": ["free-tier-active", "redis"],
+  "one_liner": "Serverless Redis-compatible data platform with per-command pricing; the Free plan includes one database with monthly command and bandwidth allowances."
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "clerk",
+  "name": "Clerk",
+  "category": "auth",
+  "website_url": "https://clerk.com",
+  "free_tier": [
+    { "limit_name": "Monthly retained users (MRUs)", "limit_value": "50,000 per app" },
+    { "limit_name": "Monthly retained organizations", "limit_value": "100 per app" },
+    { "limit_name": "Dashboard seats", "limit_value": "Up to 3" },
+    { "limit_name": "Applications", "limit_value": "Unlimited" },
+    { "limit_name": "Session lifetime", "limit_value": "Fixed 7 days" },
+    { "limit_name": "Application log retention", "limit_value": "1 day" }
+  ],
+  "source_url": "https://clerk.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2023-12-01",
+      "change": "Free tier set at 10,000 monthly active users (MAUs); this level remained in place until February 2026.",
+      "source_url": "https://clerk.com/articles/clerk-pricing-explained"
+    },
+    {
+      "date": "2026-02-05",
+      "change": "Free allotment raised to 50,000 monthly retained users (MRUs); the billing metric changed from monthly active users to monthly retained users.",
+      "source_url": "https://clerk.com/articles/clerk-pricing-explained"
+    }
+  ],
+  "tags": ["free-tier-active", "no-credit-card"],
+  "one_liner": "User management and authentication platform providing APIs and prebuilt UI components for sign-up, sign-in, and user profiles.",
+  "notes": "A user counts as a monthly retained user only if they return to the app at least 24 hours after signing up. The free plan excludes SMS codes, passkeys, MFA, and enterprise connections."
+}

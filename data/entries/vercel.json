@@ -1,0 +1,28 @@
+{
+  "slug": "vercel",
+  "name": "Vercel",
+  "category": "hosting",
+  "website_url": "https://vercel.com",
+  "free_tier": [
+    { "limit_name": "Fast Data Transfer", "limit_value": "100 GB/month" },
+    { "limit_name": "Edge Requests", "limit_value": "1,000,000/month" },
+    { "limit_name": "Function Invocations", "limit_value": "1,000,000/month" },
+    { "limit_name": "Active CPU (Functions)", "limit_value": "4 CPU-hours/month" },
+    { "limit_name": "Provisioned Memory (Functions)", "limit_value": "360 GB-hours/month" },
+    { "limit_name": "Blob Storage", "limit_value": "1 GB/month" },
+    { "limit_name": "Image Transformations", "limit_value": "5,000/month" },
+    { "limit_name": "Function maximum duration", "limit_value": "300 seconds (5 minutes)" }
+  ],
+  "source_url": "https://vercel.com/docs/plans/hobby",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2024-01-11",
+      "change": "Personal accounts were converted into free Hobby teams, with personal projects moved under a team slug; Vercel stated the free experience was otherwise unchanged, and per Vercel docs the account's usage and activity log reset on conversion.",
+      "source_url": "https://vercel.com/changelog/2024-01-account-changes"
+    }
+  ],
+  "tags": ["free-tier-restricted", "non-commercial-only"],
+  "one_liner": "Frontend cloud platform for deploying web apps, static sites, and serverless functions, with a free Hobby plan limited to personal, non-commercial projects.",
+  "notes": "Vercel's docs state, citing its fair use guidelines, that 'the Hobby plan restricts users to non-commercial, personal use only'; the pricing page FAQ likewise says 'Our Hobby plan is for personal, non-commercial use.' There are no billing cycles on Hobby: exceeding a usage limit generally pauses that feature until 30 days have passed. Data transfer, blob storage, and image transformation figures are from vercel.com/pricing; other limits are from the Hobby plan docs."
+}

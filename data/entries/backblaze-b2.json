@@ -1,0 +1,25 @@
+{
+  "slug": "backblaze-b2",
+  "name": "Backblaze B2",
+  "category": "storage",
+  "website_url": "https://www.backblaze.com/cloud-storage",
+  "free_tier": [
+    { "limit_name": "Storage", "limit_value": "First 10 GB always free" },
+    { "limit_name": "Egress", "limit_value": "Free up to 3x average monthly storage" },
+    { "limit_name": "Egress via partner CDNs/compute", "limit_value": "Free above the 3x allowance through many CDN and compute partners" },
+    { "limit_name": "Class A, B, and C API calls", "limit_value": "Free for pay-as-you-go customers" },
+    { "limit_name": "Class D transactions", "limit_value": "First 2,500 calls per day free" }
+  ],
+  "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2023-08-23",
+      "change": "Announced free egress up to 3x average monthly storage for all B2 customers (effective October 3, 2023); pay-as-you-go storage price increased from $5/TB to $6/TB.",
+      "source_url": "https://www.backblaze.com/blog/2023-product-announcement/"
+    }
+  ],
+  "tags": ["free-tier-active", "always-free"],
+  "one_liner": "S3-compatible cloud object storage with pay-as-you-go pricing and free egress up to 3x average monthly storage.",
+  "notes": "Beyond the free allowances, storage is $6.95/TB per month and egress above the 3x monthly average allowance is $0.01/GB (per the pricing page at verification)."
+}

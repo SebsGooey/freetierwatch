@@ -1,0 +1,19 @@
+{
+  "slug": "github-pages",
+  "name": "GitHub Pages",
+  "category": "hosting",
+  "website_url": "https://pages.github.com",
+  "free_tier": [
+    { "limit_name": "Published site size", "limit_value": "1 GB maximum" },
+    { "limit_name": "Source repository size", "limit_value": "1 GB recommended limit" },
+    { "limit_name": "Bandwidth", "limit_value": "Soft limit of 100 GB/month" },
+    { "limit_name": "Builds", "limit_value": "Soft limit of 10 builds/hour (does not apply to custom GitHub Actions workflows)" },
+    { "limit_name": "Deployment timeout", "limit_value": "10 minutes" }
+  ],
+  "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "always-free"],
+  "one_liner": "Static site hosting service that publishes websites directly from GitHub repositories, free with soft usage limits.",
+  "notes": "Bandwidth and build limits are described by GitHub as soft limits; sites exceeding them may receive rate-limited responses (HTTP 429) or outreach from GitHub Support. The limits page prohibits using Pages for commercial transactions, providing commercial software as a service, or handling sensitive data."
+}

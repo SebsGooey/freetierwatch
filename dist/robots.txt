@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sebsgooey.github.io/freetierwatch/sitemap-index.xml

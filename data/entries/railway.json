@@ -1,0 +1,31 @@
+{
+  "slug": "railway",
+  "name": "Railway",
+  "category": "hosting",
+  "website_url": "https://railway.com",
+  "free_tier": [
+    { "limit_name": "Trial credit", "limit_value": "One-time $5 grant at signup; expires in 30 days" },
+    { "limit_name": "Free plan credits (after trial)", "limit_value": "$1/month, non-rollover" },
+    { "limit_name": "Free plan RAM", "limit_value": "0.5 GB per service" },
+    { "limit_name": "Free plan CPU", "limit_value": "1 vCPU per service" },
+    { "limit_name": "Free plan volume storage", "limit_value": "0.5 GB" },
+    { "limit_name": "Free plan replicas", "limit_value": "1 per service" }
+  ],
+  "source_url": "https://docs.railway.com/reference/pricing/plans",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2023-08-01",
+      "change": "Starter plan with recurring $5 monthly free credits was sunset; new users instead received a one-time $5 trial credit, with the $5/month Hobby plan as the paid entry point.",
+      "source_url": "https://blog.railway.com/p/pricing-and-plans-migration-guide-2023"
+    },
+    {
+      "date": "2025-08-27",
+      "change": "Free plan introduced: after the one-time $5 trial (30 days), accounts are funded with $1 of non-rollover free credits each month.",
+      "source_url": "https://blog.railway.com/p/free-plan"
+    }
+  ],
+  "tags": ["free-tier-active", "no-credit-card"],
+  "one_liner": "Usage-based cloud platform for deploying apps and databases from Git or Docker images; new users get a one-time $5 trial, then a Free plan with $1 of monthly credits.",
+  "notes": "No credit card is required for the trial (per railway.com/pricing). Per the free trial docs (docs.railway.com/reference/pricing/free-trial), trial projects are limited to 1 GB RAM, shared vCPU cores, and 5 services per project, and Railway deletes stateful volumes created by Trial accounts 30 days after trial credits expire."
+}

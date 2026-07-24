@@ -1,0 +1,19 @@
+{
+  "slug": "circleci",
+  "name": "CircleCI",
+  "category": "ci-cd",
+  "website_url": "https://circleci.com",
+  "free_tier": [
+    { "limit_name": "Build minutes", "limit_value": "Up to 6,000 build minutes/month (small Docker resource class)" },
+    { "limit_name": "Active users", "limit_value": "Up to 5 active users/month" },
+    { "limit_name": "Concurrency", "limit_value": "30x concurrency" },
+    { "limit_name": "Self-hosted runner tasks", "limit_value": "5 concurrent tasks" },
+    { "limit_name": "Flaky test detection", "limit_value": "Limited to 5 tests" }
+  ],
+  "source_url": "https://circleci.com/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "no-credit-card"],
+  "one_liner": "Cloud continuous integration and delivery platform with hosted Docker, Linux, Windows, Arm, and macOS build environments.",
+  "notes": "No credit card required for the Free plan. The paid Performance plan starts at $15/month and includes 30,000 credits free per month."
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "resend",
+  "name": "Resend",
+  "category": "email",
+  "website_url": "https://resend.com",
+  "free_tier": [
+    { "limit_name": "Emails", "limit_value": "3,000/month" },
+    { "limit_name": "Daily sending cap", "limit_value": "100 emails/day" },
+    { "limit_name": "Domains", "limit_value": "1" },
+    { "limit_name": "Marketing contacts", "limit_value": "1,000" },
+    { "limit_name": "Data retention", "limit_value": "30 days" },
+    { "limit_name": "Automation runs", "limit_value": "10,000/month (no overage)" }
+  ],
+  "source_url": "https://resend.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2023-06-12",
+      "change": "Free plan increased from 100 emails per month to 3,000 emails per month with a 100 emails per day cap.",
+      "source_url": "https://resend.com/blog/new-free-tier"
+    }
+  ],
+  "tags": ["free-tier-active", "daily-cap"],
+  "one_liner": "Email API for developers for sending transactional and marketing email."
+}

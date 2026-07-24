@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "freetierwatch-entry.schema.json",
+  "title": "FreeTierWatch Entry",
+  "description": "One cloud/dev-platform service and the current state of its free tier. Every fact must carry a source_url that was actually fetched. Tags must include exactly one status tag: free-tier-active (usable free tier exists), free-tier-restricted (free tier exists but with a major usage restriction, e.g. non-commercial only or sleeps on inactivity), or no-free-tier (free tier withdrawn or never existed; entry documents that fact).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "name",
+    "category",
+    "website_url",
+    "free_tier",
+    "source_url",
+    "last_verified",
+    "change_history",
+    "tags",
+    "one_liner"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "URL-safe unique identifier; must equal the entry's filename without .json"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Official service name, e.g. 'Cloudflare Workers'"
+    },
+    "category": {
+      "enum": [
+        "hosting",
+        "serverless",
+        "database",
+        "auth",
+        "storage",
+        "email",
+        "ci-cd",
+        "monitoring",
+        "cdn",
+        "api-tools"
+      ]
+    },
+    "website_url": {
+      "type": "string",
+      "pattern": "^https?://",
+      "description": "Service homepage"
+    },
+    "free_tier": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Current free-tier limits as table-renderable rows. If no free tier exists, one row stating that fact (limit_name: 'Free tier', limit_value: 'None — ...').",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["limit_name", "limit_value"],
+        "properties": {
+          "limit_name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "e.g. 'Bandwidth', 'Requests/day', 'Storage'"
+          },
+          "limit_value": {
+            "type": "string",
+            "minLength": 1,
+            "description": "e.g. '100 GB/month', '100,000 requests/day'"
+          }
+        }
+      }
+    },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https?://",
+      "description": "The vendor page (pricing/docs) that states the free tier; must have been fetched during curation"
+    },
+    "last_verified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO date the source_url was last fetched and the facts confirmed"
+    },
+    "change_history": {
+      "type": "array",
+      "description": "Dated factual changes to the free tier, oldest first. Facts only, no opinions. Empty array is allowed for services with no notable changes.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "change", "source_url"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "description": "Date the change took effect or was announced (use the 1st of the month if only month is known)"
+          },
+          "change": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Neutral statement of what changed"
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https?://",
+            "description": "Page documenting the change (vendor announcement, changelog, docs)"
+          }
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "description": "Lowercase kebab-case tags. Must include exactly one of: free-tier-active, free-tier-restricted, no-free-tier. Optional conventions: credit-card-required, no-credit-card, non-commercial-only, sleeps-on-idle, trial-only, always-free."
+    },
+    "one_liner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "Neutral one-sentence description of the service"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional factual notes (gotchas stated by the vendor, scope clarifications). No opinions."
+    }
+  }
+}

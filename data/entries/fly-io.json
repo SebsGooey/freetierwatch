@@ -1,0 +1,29 @@
+{
+  "slug": "fly-io",
+  "name": "Fly.io",
+  "category": "hosting",
+  "website_url": "https://fly.io",
+  "free_tier": [
+    {
+      "limit_name": "Free tier",
+      "limit_value": "None — new customers are billed pay-as-you-go for resource usage after a one-time free trial; only organizations on plans purchased before October 7, 2024 retain small free allowances (up to 3 shared-cpu-1x 256MB VMs and 3GB persistent volume storage)."
+    }
+  ],
+  "source_url": "https://fly.io/docs/about/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2024-06-17",
+      "change": "Fly.io announced that new organizations would be placed on the new Pay As You Go plan and that the $5/month Hobby plan was discontinued for new signups; existing Legacy Hobby, Hobby, Launch, and Scale plan organizations were grandfathered.",
+      "source_url": "https://community.fly.io/t/fresh-produce-pay-as-you-go-plan/20385"
+    },
+    {
+      "date": "2024-10-07",
+      "change": "Hobby, Launch, and Scale plans deprecated; free allowances (up to 3 shared-cpu-1x 256MB VMs, 3GB persistent volume storage, and regional data transfer) remain honored only for organizations that were on those plans before this date. Fly.io no longer offers plans to new customers.",
+      "source_url": "https://fly.io/docs/about/pricing/"
+    }
+  ],
+  "tags": ["no-free-tier", "trial-only"],
+  "one_liner": "Platform for running full-stack apps and databases on Fly Machines (VMs) in regions close to users, billed pay-as-you-go with no ongoing free tier for new customers.",
+  "notes": "Pricing docs state 'Fly.io no longer offers plans to new customers' and 'There are no free allowances during the free trial.' Per the free trial docs (fly.io/docs/about/free-trial/), a trial includes 2 hours of machine runtime or 7 days of access (whichever comes first), max 10 machines, 20GB of volume storage, up to 2 vCPUs and 4GB memory per machine; trial machines auto-stop after running for 5 minutes, and apps stop running if no payment method is added by the end of the trial."
+}

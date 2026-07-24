@@ -1,0 +1,30 @@
+{
+  "slug": "turso",
+  "name": "Turso",
+  "category": "database",
+  "website_url": "https://turso.tech",
+  "free_tier": [
+    { "limit_name": "Databases", "limit_value": "100" },
+    { "limit_name": "Storage", "limit_value": "5 GB" },
+    { "limit_name": "Rows read", "limit_value": "500 million/month" },
+    { "limit_name": "Rows written", "limit_value": "10 million/month" },
+    { "limit_name": "Syncs", "limit_value": "3 GB/month" },
+    { "limit_name": "Point-in-time restore", "limit_value": "1 day" }
+  ],
+  "source_url": "https://turso.tech/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2025-03-19",
+      "change": "Turso announced the Developer plan ($4.99/month paid yearly) replacing the previous Hobby plan.",
+      "source_url": "https://turso.tech/blog/turso-cloud-debuts-the-new-developer-plan"
+    },
+    {
+      "date": "2025-03-31",
+      "change": "Free plan limits changed to 500 million rows read/month, 10 million rows written/month, and 5 GB of storage; cold starts were removed from the Free plan.",
+      "source_url": "https://turso.tech/blog/turso-cloud-debuts-the-new-developer-plan"
+    }
+  ],
+  "tags": ["free-tier-active", "no-credit-card", "sqlite"],
+  "one_liner": "Managed SQLite-compatible database platform (Turso Cloud) with a $0 Free plan covering 100 databases and usage-based read/write allowances."
+}

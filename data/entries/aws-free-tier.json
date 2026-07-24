@@ -1,0 +1,25 @@
+{
+  "slug": "aws-free-tier",
+  "name": "AWS Free Tier",
+  "category": "hosting",
+  "website_url": "https://aws.amazon.com/free/",
+  "free_tier": [
+    { "limit_name": "Signup credits (new accounts)", "limit_value": "$100 in credits immediately at signup" },
+    { "limit_name": "Earnable credits", "limit_value": "Up to $100 more by completing activities (up to $200 total over 6 months)" },
+    { "limit_name": "Free account plan duration", "limit_value": "Up to 6 months; account closes after 6 months or when credits run out, whichever comes first" },
+    { "limit_name": "Services on free account plan", "limit_value": "Access to over 90 services, no charges and no surprise overages" },
+    { "limit_name": "Always-free services", "limit_value": "30+ AWS services always free within monthly usage limits, on both Free and Paid plans" }
+  ],
+  "source_url": "https://aws.amazon.com/free/",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2025-07-15",
+      "change": "AWS replaced the 12-month Free Tier for new accounts with a credit-based program: $100 in credits at signup, up to an additional $100 earnable through activities, and a free account plan lasting 6 months or until credits are exhausted. Accounts created before July 15, 2025 remain in the legacy Free Tier program. Always-free services continue.",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-free-tier-update-new-customers-can-get-started-and-explore-aws-with-up-to-200-in-credits/"
+    }
+  ],
+  "tags": ["free-tier-active", "trial-credits", "always-free"],
+  "one_liner": "Amazon Web Services' free program: new-account credits with a 6-month free account plan, plus 30+ always-free services with monthly usage limits.",
+  "notes": "Per AWS docs, free account plans do not have access to certain AWS services that would rapidly consume the credit amount, and the plan ends after six months or when credits are fully used. Legacy accounts created before 2025-07-15 keep the earlier 12-month Free Tier model (see https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html)."
+}

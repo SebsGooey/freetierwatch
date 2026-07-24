@@ -1,0 +1,27 @@
+{
+  "slug": "oracle-cloud",
+  "name": "Oracle Cloud Always Free",
+  "category": "hosting",
+  "website_url": "https://www.oracle.com/cloud/",
+  "free_tier": [
+    { "limit_name": "Arm compute (Ampere A1)", "limit_value": "1,500 OCPU-hours + 9,000 GB-hours/month free on VM.Standard.A1.Flex (equivalent to 2 OCPUs and 12 GB memory)" },
+    { "limit_name": "AMD compute", "limit_value": "Up to 2 VM.Standard.E2.1.Micro instances (1/8 OCPU, 1 GB memory each)" },
+    { "limit_name": "Block volume storage", "limit_value": "200 GB total (boot + block volumes combined), 5 volume backups" },
+    { "limit_name": "Object Storage", "limit_value": "20 GB combined Standard/Infrequent Access/Archive (Always Free-only accounts), 50,000 API requests/month" },
+    { "limit_name": "Autonomous Database", "limit_value": "2 Always Free instances, 20 GB storage and 1 Oracle CPU each" },
+    { "limit_name": "Outbound data transfer", "limit_value": "10 TB/month" },
+    { "limit_name": "Load balancer", "limit_value": "1 flexible load balancer (10 Mbps)" }
+  ],
+  "source_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2026-06-15",
+      "change": "Oracle reduced the Always Free Ampere A1 compute allowance from 3,000 OCPU-hours and 18,000 GB-hours per month (4 OCPUs, 24 GB RAM) to 1,500 OCPU-hours and 9,000 GB-hours per month (2 OCPUs, 12 GB RAM); the change was made via a documentation update without a formal announcement.",
+      "source_url": "https://www.infoq.com/news/2026/07/oracle-cloud-free-tier-limits/"
+    }
+  ],
+  "tags": ["free-tier-active", "always-free"],
+  "one_liner": "Oracle Cloud Infrastructure resources that remain free indefinitely under the Always Free program, including Arm compute, two AMD micro VMs, and two Autonomous Databases.",
+  "notes": "The 20 GB Object Storage limit applies to Always Free-only accounts. The Always Free flexible load balancer applies to tenancies created on or after December 15, 2020."
+}

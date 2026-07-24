@@ -1,0 +1,15 @@
+{
+  "slug": "brevo",
+  "name": "Brevo",
+  "category": "email",
+  "website_url": "https://www.brevo.com/",
+  "free_tier": [
+    { "limit_name": "Emails", "limit_value": "9,000/month" }
+  ],
+  "source_url": "https://www.brevo.com/newsletter-software/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active"],
+  "one_liner": "Marketing platform offering email and SMS campaigns, CRM, and marketing automation.",
+  "notes": "Brevo's newsletter software page states 'Free 9,000 emails a month'. Brevo's main pricing page is rendered client-side and its plan table could not be text-verified at last check, so further free-plan limits (such as a daily sending cap) are not recorded here."
+}

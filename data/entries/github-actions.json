@@ -1,0 +1,19 @@
+{
+  "slug": "github-actions",
+  "name": "GitHub Actions",
+  "category": "ci-cd",
+  "website_url": "https://github.com/features/actions",
+  "free_tier": [
+    { "limit_name": "Public repositories", "limit_value": "Free on standard GitHub-hosted runners" },
+    { "limit_name": "Self-hosted runners", "limit_value": "Free" },
+    { "limit_name": "Private repo minutes (GitHub Free plan)", "limit_value": "2,000 minutes/month" },
+    { "limit_name": "Private repo artifact storage (GitHub Free plan)", "limit_value": "500 MB" },
+    { "limit_name": "Cache storage", "limit_value": "10 GB per repository" }
+  ],
+  "source_url": "https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active"],
+  "one_liner": "CI/CD and workflow automation service built into GitHub, free for public repositories and metered for private ones.",
+  "notes": "Included minute quotas apply to private repositories on GitHub-hosted runners; GitHub Pro and Team plans include 3,000 minutes/month and Enterprise Cloud includes 50,000 minutes/month. Usage beyond included amounts is billed to the repository owner's account."
+}

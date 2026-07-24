@@ -1,0 +1,19 @@
+{
+  "slug": "val-town",
+  "name": "Val Town",
+  "category": "serverless",
+  "website_url": "https://www.val.town/",
+  "free_tier": [
+    { "limit_name": "Runs", "limit_value": "100,000/day" },
+    { "limit_name": "Cron intervals", "limit_value": "15 minutes minimum" },
+    { "limit_name": "Wall clock time", "limit_value": "1 minute per run" },
+    { "limit_name": "Log retention", "limit_value": "3 days" },
+    { "limit_name": "Public vals", "limit_value": "Unlimited" }
+  ],
+  "source_url": "https://www.val.town/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "daily-cap"],
+  "one_liner": "Platform for writing and instantly deploying small serverless apps, internal tools, and automations to live URLs.",
+  "notes": "Townie (AI assistant) credits are not included on the free plan; the Pro plan adds AI credits, 2,000 private vals, 1-minute cron intervals, and 10-minute wall clock time per run."
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "sentry",
+  "name": "Sentry",
+  "category": "monitoring",
+  "website_url": "https://sentry.io",
+  "free_tier": [
+    { "limit_name": "Errors", "limit_value": "5k errors/month" },
+    { "limit_name": "Spans (tracing)", "limit_value": "5M spans/month" },
+    { "limit_name": "Session replays", "limit_value": "50 replays/month" },
+    { "limit_name": "Logs", "limit_value": "5 GB/month" },
+    { "limit_name": "Attachments", "limit_value": "1 GB/month" },
+    { "limit_name": "Uptime / cron monitors", "limit_value": "1 uptime monitor, 1 cron monitor" },
+    { "limit_name": "Users", "limit_value": "1 user" },
+    { "limit_name": "Data retention", "limit_value": "30-day lookback" }
+  ],
+  "source_url": "https://sentry.io/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "monitoring"],
+  "one_liner": "Application monitoring platform for error tracking, distributed tracing, session replay, and log management.",
+  "notes": "The free Developer plan is limited to one user. The next tier (Team) starts at $26/month billed annually with default pre-paid data."
+}

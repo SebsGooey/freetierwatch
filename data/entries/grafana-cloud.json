@@ -1,0 +1,21 @@
+{
+  "slug": "grafana-cloud",
+  "name": "Grafana Cloud",
+  "category": "monitoring",
+  "website_url": "https://grafana.com",
+  "free_tier": [
+    { "limit_name": "Metrics", "limit_value": "10k active series/month, 14 days retention" },
+    { "limit_name": "Logs", "limit_value": "50 GB ingested/month, 14 day retention" },
+    { "limit_name": "Traces", "limit_value": "50 GB ingested/month, 14 day retention" },
+    { "limit_name": "Profiles", "limit_value": "50 GB ingested/month, 14 day retention" },
+    { "limit_name": "Grafana visualization users", "limit_value": "3 active users/month" },
+    { "limit_name": "k6 performance testing", "limit_value": "500 virtual user hours/month" },
+    { "limit_name": "Frontend observability", "limit_value": "50k sessions/month" }
+  ],
+  "source_url": "https://grafana.com/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "no-credit-card", "monitoring"],
+  "one_liner": "Managed observability stack from Grafana Labs covering metrics, logs, traces, profiles, and performance testing.",
+  "notes": "Free tier includes community support only and requires no credit card. Data retention on the free tier is 14 days. The Pro plan starts at $19/month plus usage-based charges."
+}

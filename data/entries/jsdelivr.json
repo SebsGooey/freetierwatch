@@ -1,0 +1,17 @@
+{
+  "slug": "jsdelivr",
+  "name": "jsDelivr",
+  "category": "cdn",
+  "website_url": "https://www.jsdelivr.com/",
+  "free_tier": [
+    { "limit_name": "Cost", "limit_value": "Completely free to use by anybody" },
+    { "limit_name": "Bandwidth", "limit_value": "No bandwidth limits" },
+    { "limit_name": "Content scope", "limit_value": "Open source files (npm and GitHub)" }
+  ],
+  "source_url": "https://www.jsdelivr.com/about",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "always-free", "open-source-only"],
+  "one_liner": "Free public CDN for open source files from npm and GitHub, load-balanced across multiple CDN providers.",
+  "notes": "jsDelivr states there are no bandwidth limits or premium features and that the public CDN is built for production use; traffic is served free of charge via sponsor CDN providers."
+}

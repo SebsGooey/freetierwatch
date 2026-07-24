@@ -1,0 +1,30 @@
+{
+  "slug": "ngrok",
+  "name": "ngrok",
+  "category": "api-tools",
+  "website_url": "https://ngrok.com",
+  "free_tier": [
+    { "limit_name": "Data transfer out", "limit_value": "1 GB/month" },
+    { "limit_name": "Online endpoints", "limit_value": "Up to 3" },
+    { "limit_name": "Domains", "limit_value": "1 automatically assigned dev domain" },
+    { "limit_name": "HTTP requests", "limit_value": "Up to 20,000/month" },
+    { "limit_name": "Request rate", "limit_value": "4,000/min" }
+  ],
+  "source_url": "https://ngrok.com/docs/pricing-limits/free-plan-limits",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2023-08-16",
+      "change": "ngrok began including a free static domain with every account.",
+      "source_url": "https://ngrok.com/blog/free-static-domains-ngrok-users"
+    },
+    {
+      "date": "2026-01-08",
+      "change": "Free static domains transitioned to automatically assigned dev domains (announcement post updated to reflect the change).",
+      "source_url": "https://ngrok.com/blog/free-static-domains-ngrok-users"
+    }
+  ],
+  "tags": ["free-tier-active"],
+  "one_liner": "Cloud networking service that exposes local apps and APIs through secure tunnels with gateway and traffic management features.",
+  "notes": "An interstitial page is shown on HTML browser traffic on the free plan. Per ngrok's pricing page, the free plan includes a one-time $5 usage credit and TCP endpoints require credit card verification. Custom and wildcard domains are not available on the free plan."
+}

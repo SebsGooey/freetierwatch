@@ -1,0 +1,21 @@
+{
+  "slug": "supabase",
+  "name": "Supabase",
+  "category": "database",
+  "website_url": "https://supabase.com",
+  "free_tier": [
+    { "limit_name": "Database size", "limit_value": "500 MB (shared CPU, 500 MB RAM)" },
+    { "limit_name": "File storage", "limit_value": "1 GB" },
+    { "limit_name": "Egress", "limit_value": "5 GB (plus 5 GB cached egress)" },
+    { "limit_name": "Monthly active users", "limit_value": "50,000" },
+    { "limit_name": "Edge function invocations", "limit_value": "500,000 included" },
+    { "limit_name": "Realtime peak connections", "limit_value": "200 included" },
+    { "limit_name": "Active projects", "limit_value": "2" }
+  ],
+  "source_url": "https://supabase.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-restricted", "project-pauses-on-inactivity", "postgres"],
+  "one_liner": "Open-source Postgres backend-as-a-service with auth, storage, edge functions, and realtime, offering a $0 Free plan.",
+  "notes": "Pricing page states: \"Free projects are paused after 1 week of inactivity.\" The Free plan is limited to 2 active projects."
+}

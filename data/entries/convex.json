@@ -1,0 +1,20 @@
+{
+  "slug": "convex",
+  "name": "Convex",
+  "category": "database",
+  "website_url": "https://www.convex.dev",
+  "free_tier": [
+    { "limit_name": "Database storage", "limit_value": "0.5 GB included" },
+    { "limit_name": "File storage", "limit_value": "1 GB included" },
+    { "limit_name": "Database I/O", "limit_value": "1 GB included" },
+    { "limit_name": "Function calls", "limit_value": "1 million included" },
+    { "limit_name": "Action compute", "limit_value": "20 GB-hours included" },
+    { "limit_name": "Data egress", "limit_value": "1 GB included" }
+  ],
+  "source_url": "https://www.convex.dev/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active"],
+  "one_liner": "Reactive backend platform with a document database, server functions, and realtime sync; the Free plan includes built-in resource allowances at $0.",
+  "notes": "Pricing page states the Free plan has built-in resources, while the Starter plan ($0/month) is pay-as-you-go beyond the free tier limits. Paid tiers are Professional ($25 per developer/month) and Business & Enterprise ($2,500 monthly minimum)."
+}

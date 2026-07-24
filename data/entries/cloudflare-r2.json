@@ -1,0 +1,24 @@
+{
+  "slug": "cloudflare-r2",
+  "name": "Cloudflare R2",
+  "category": "storage",
+  "website_url": "https://www.cloudflare.com/developer-platform/products/r2/",
+  "free_tier": [
+    { "limit_name": "Storage", "limit_value": "10 GB-month per month" },
+    { "limit_name": "Class A operations", "limit_value": "1 million requests/month" },
+    { "limit_name": "Class B operations", "limit_value": "10 million requests/month" },
+    { "limit_name": "Egress", "limit_value": "Free (R2 charges no egress fees)" }
+  ],
+  "source_url": "https://developers.cloudflare.com/r2/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2022-05-11",
+      "change": "R2 entered open beta with a forever-free tier of 10 GB-months of storage, 1 million Class A operations, and 10 million Class B operations per month.",
+      "source_url": "https://blog.cloudflare.com/r2-open-beta/"
+    }
+  ],
+  "tags": ["free-tier-active", "always-free"],
+  "one_liner": "S3-compatible object storage from Cloudflare with zero egress fees.",
+  "notes": "The free tier applies to Standard storage only, not Infrequent Access storage. Usage is rounded up to the next billing unit."
+}

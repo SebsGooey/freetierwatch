@@ -1,0 +1,24 @@
+{
+  "slug": "render",
+  "name": "Render",
+  "category": "hosting",
+  "website_url": "https://render.com",
+  "free_tier": [
+    { "limit_name": "Free instance hours", "limit_value": "750 hours/month per workspace (no rollover)" },
+    { "limit_name": "Web service idle spin-down", "limit_value": "Spins down after 15 minutes without inbound traffic; spin-up takes about one minute" },
+    { "limit_name": "Free Postgres", "limit_value": "1 GB storage; one active per workspace; expires 30 days after creation" },
+    { "limit_name": "Free Key Value (Redis-compatible)", "limit_value": "One active instance per workspace; in-memory only, data lost on restart" }
+  ],
+  "source_url": "https://render.com/docs/free",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2024-05-20",
+      "change": "Expiration for newly created free PostgreSQL databases was reduced from 90 days to 30 days; free databases created before this date kept the 90-day window.",
+      "source_url": "https://render.com/changelog/free-postgresql-instances-now-expire-after-30-days-previously-90"
+    }
+  ],
+  "tags": ["free-tier-restricted", "sleeps-on-idle"],
+  "one_liner": "Cloud application platform for web services, static sites, cron jobs, and databases, with a free tier for web services, Postgres, and key-value stores.",
+  "notes": "If a workspace consumes all 750 free instance hours in a month, Render suspends all of its free web services until the start of the next month (spun-down services don't consume hours). Expired free Postgres databases get a 14-day grace period to upgrade before deletion. Free usage counts against monthly included outbound bandwidth and build pipeline minutes, and Render may suspend a free web service that initiates an uncommonly high volume of traffic."
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "mongodb-atlas",
+  "name": "MongoDB Atlas",
+  "category": "database",
+  "website_url": "https://www.mongodb.com/products/platform/atlas-database",
+  "free_tier": [
+    { "limit_name": "Storage", "limit_value": "0.5 GB" },
+    { "limit_name": "Connections", "limit_value": "500 maximum" },
+    { "limit_name": "Throughput", "limit_value": "100 operations per second" },
+    { "limit_name": "Data transfer", "limit_value": "10 GB in and 10 GB out per 7-day rolling period" },
+    { "limit_name": "Free clusters per project", "limit_value": "1" },
+    { "limit_name": "Databases / collections", "limit_value": "100 databases, 500 collections total" }
+  ],
+  "source_url": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "cluster-pauses-on-inactivity", "no-backups-on-free"],
+  "one_liner": "MongoDB's managed document database service; the Free cluster tier (formerly M0) provides a shared cluster at no cost.",
+  "notes": "Per the Atlas docs, Free clusters pause automatically after 30 days of inactivity with zero connections, automated backups are not available (manual mongodump/mongorestore only), and sharding is not supported."
+}

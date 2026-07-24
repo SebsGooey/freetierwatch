@@ -1,0 +1,26 @@
+{
+  "slug": "heroku",
+  "name": "Heroku",
+  "category": "hosting",
+  "website_url": "https://www.heroku.com",
+  "free_tier": [
+    { "limit_name": "Free tier", "limit_value": "None — cheapest plan is the Eco dyno at $5/month (0.5 GB RAM, personal accounts only, sleeps after 30 minutes of inactivity)" }
+  ],
+  "source_url": "https://www.heroku.com/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2022-08-25",
+      "change": "Heroku announced it would phase out the free plans for Heroku Dynos, Heroku Postgres, and Heroku Data for Redis, and begin deleting inactive accounts.",
+      "source_url": "https://www.heroku.com/blog/next-chapter/"
+    },
+    {
+      "date": "2022-11-28",
+      "change": "Heroku stopped offering free product plans and began shutting down free dynos and data services.",
+      "source_url": "https://www.heroku.com/blog/next-chapter/"
+    }
+  ],
+  "tags": ["no-free-tier", "sleeps-on-idle"],
+  "one_liner": "Managed platform-as-a-service for deploying and running applications; free plans were discontinued in November 2022.",
+  "notes": "Cheapest paid data services are Heroku Key-Value Store Mini at $3/month (25 MB) and Heroku Postgres Essential-0 at $5/month (1 GB disk). Eco dynos sleep after 30 minutes of inactivity and are for personal accounts only."
+}

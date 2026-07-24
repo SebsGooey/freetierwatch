@@ -1,0 +1,21 @@
+{
+  "slug": "firebase",
+  "name": "Firebase",
+  "category": "database",
+  "website_url": "https://firebase.google.com",
+  "free_tier": [
+    { "limit_name": "Firestore stored data", "limit_value": "1 GiB total" },
+    { "limit_name": "Firestore document reads", "limit_value": "50,000/day" },
+    { "limit_name": "Firestore document writes", "limit_value": "20,000/day" },
+    { "limit_name": "Firestore document deletes", "limit_value": "20,000/day" },
+    { "limit_name": "Hosting storage", "limit_value": "10 GB" },
+    { "limit_name": "Hosting data transfer", "limit_value": "360 MB/day" },
+    { "limit_name": "Authentication", "limit_value": "50,000 monthly active users" }
+  ],
+  "source_url": "https://firebase.google.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active"],
+  "one_liner": "Google's app development platform; the Spark plan provides no-cost quotas for Firestore, Hosting, Authentication, Realtime Database, and other services.",
+  "notes": "Spark plan Firestore limits apply to the Standard edition. Realtime Database on Spark includes 1 GB stored and 10 GB/month downloaded. Cloud Storage no-cost quotas differ between legacy *.appspot.com buckets and *.firebasestorage.app buckets."
+}

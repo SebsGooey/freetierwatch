@@ -1,0 +1,21 @@
+{
+  "slug": "deno-deploy",
+  "name": "Deno Deploy",
+  "category": "serverless",
+  "website_url": "https://deno.com/deploy",
+  "free_tier": [
+    { "limit_name": "Requests", "limit_value": "1,000,000/month" },
+    { "limit_name": "Egress bandwidth", "limit_value": "20 GB/month" },
+    { "limit_name": "CPU time", "limit_value": "15 hours/month" },
+    { "limit_name": "Memory-time", "limit_value": "350 GB-hours/month" },
+    { "limit_name": "Apps", "limit_value": "20 active at a time" },
+    { "limit_name": "KV storage", "limit_value": "1 GiB" },
+    { "limit_name": "Custom domains", "limit_value": "50 per organization" }
+  ],
+  "source_url": "https://deno.com/deploy/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active"],
+  "one_liner": "Serverless platform from the Deno company for running JavaScript and TypeScript apps, with a monthly free tier for requests, egress, and compute time.",
+  "notes": "The Free plan also includes 1 GiB volume storage, 450,000 KV read units and 300,000 KV write units per month, up to 5 team members, and community support via Discord. Paid plans are Pro ($20/month) and Builder ($200/month)."
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "azure-free-tier",
+  "name": "Microsoft Azure Free Tier",
+  "category": "hosting",
+  "free_tier": [
+    { "limit_name": "New-account credit", "limit_value": "$200 in Azure credits to be used within the first 30 days of sign-up" },
+    { "limit_name": "12-month free services", "limit_value": "Free monthly amounts of select services for 12 months from account creation" },
+    { "limit_name": "Always-free services", "limit_value": "65+ always-free services with an Azure account" }
+  ],
+  "website_url": "https://azure.microsoft.com/en-us/",
+  "source_url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0044p/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "trial-credits", "always-free", "credit-card-required"],
+  "one_liner": "Microsoft Azure's free account: $200 credit for the first 30 days, 12 months of select free service amounts, and 65+ always-free services.",
+  "notes": "Sign-up requires a phone number, a non-prepaid credit or debit card, and a Microsoft or GitHub account; the card is not charged except for a temporary authorization hold. Unused credit is lost after the first 30 days, and continuing requires upgrading to pay-as-you-go. The 65+ always-free figure and 12-month free service list are stated at https://azure.microsoft.com/en-us/pricing/free-services. Limited to one free account per eligible customer."
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "neon",
+  "name": "Neon",
+  "category": "database",
+  "website_url": "https://neon.com",
+  "free_tier": [
+    { "limit_name": "Storage", "limit_value": "0.5 GB per project" },
+    { "limit_name": "Compute", "limit_value": "100 CU-hours per project per month" },
+    { "limit_name": "Projects", "limit_value": "100" },
+    { "limit_name": "Branches", "limit_value": "10 per project" },
+    { "limit_name": "Autoscaling", "limit_value": "Up to 2 CU (8 GB RAM)" },
+    { "limit_name": "Restore window", "limit_value": "6 hours (1 GB limit)" },
+    { "limit_name": "Public network egress", "limit_value": "5 GB included" }
+  ],
+  "source_url": "https://neon.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2025-10-01",
+      "change": "Free plan monthly compute allowance doubled from 50 to 100 CU-hours per project.",
+      "source_url": "https://neon.com/blog/major-compute-price-reduction-on-neon"
+    }
+  ],
+  "tags": ["free-tier-active", "scales-to-zero", "no-credit-card", "postgres"],
+  "one_liner": "Serverless Postgres platform with branching and autoscaling, offering a permanent Free plan with per-project storage and compute allowances.",
+  "notes": "Neon's plans docs state that on the Free plan scale-to-zero activates after 5 minutes of inactivity and cannot be disabled, and that running out of CU-hours or network transfer suspends compute until the next billing period or an upgrade. The pricing page states the Free plan is permanent (not a trial) and requires no credit card."
+}

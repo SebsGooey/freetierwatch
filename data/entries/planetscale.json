@@ -1,0 +1,29 @@
+{
+  "slug": "planetscale",
+  "name": "PlanetScale",
+  "category": "database",
+  "website_url": "https://planetscale.com",
+  "free_tier": [
+    {
+      "limit_name": "Free tier",
+      "limit_value": "None — Hobby plan retired April 8, 2024; cheapest listed option is the single-node Postgres PS-5 at $5/month"
+    }
+  ],
+  "source_url": "https://planetscale.com/pricing",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2024-03-06",
+      "change": "PlanetScale announced that the free Hobby plan would be retired on April 8, 2024.",
+      "source_url": "https://planetscale.com/blog/planetscale-forever"
+    },
+    {
+      "date": "2024-04-08",
+      "change": "The free Hobby plan was retired.",
+      "source_url": "https://planetscale.com/blog/planetscale-forever"
+    }
+  ],
+  "tags": ["no-free-tier", "mysql", "postgres"],
+  "one_liner": "Managed database platform offering Vitess (MySQL) and Postgres clusters; it has had no free tier since the Hobby plan was retired in April 2024.",
+  "notes": "The pricing page fetched on 2026-07-23 lists no free plan or free trial; the lowest-priced option shown is the Postgres EBS non-HA PS-5 at $5/month."
+}

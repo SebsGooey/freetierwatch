@@ -1,0 +1,21 @@
+{
+  "slug": "cloudflare-workers",
+  "name": "Cloudflare Workers",
+  "category": "serverless",
+  "website_url": "https://workers.cloudflare.com",
+  "free_tier": [
+    { "limit_name": "Requests", "limit_value": "100,000/day (resets at midnight UTC)" },
+    { "limit_name": "CPU time", "limit_value": "10 ms per invocation" },
+    { "limit_name": "Static asset requests", "limit_value": "Free and unlimited" },
+    { "limit_name": "Worker scripts", "limit_value": "100 per account" },
+    { "limit_name": "Workers KV", "limit_value": "100,000 reads/day, 1,000 writes/day, 1 GB storage" },
+    { "limit_name": "D1 database", "limit_value": "5 million rows read/day, 100,000 rows written/day, 5 GB total storage" },
+    { "limit_name": "Durable Objects", "limit_value": "100,000 requests/day, 13,000 GB-s duration/day" }
+  ],
+  "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "always-free"],
+  "one_liner": "Serverless platform for running JavaScript/WebAssembly functions on Cloudflare's global edge network, with a recurring free plan.",
+  "notes": "Cloudflare's pricing docs state 'All Pages Functions are billed as Workers. All pricing and inclusions in this document apply to Pages Functions', so this free plan also covers Cloudflare Pages Functions. Per the Workers limits docs, free-plan Workers also have 128 MB memory per isolate, 3 MB script size (gzipped), and 50 subrequests per request."
+}

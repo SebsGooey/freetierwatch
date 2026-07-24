@@ -1,0 +1,31 @@
+{
+  "slug": "netlify",
+  "name": "Netlify",
+  "category": "hosting",
+  "website_url": "https://www.netlify.com",
+  "free_tier": [
+    { "limit_name": "Monthly credits", "limit_value": "300 credits/month (hard limit; no additional credit purchases or auto recharge)" },
+    { "limit_name": "Production deploys", "limit_value": "15 credits per deploy" },
+    { "limit_name": "Bandwidth", "limit_value": "20 credits per GB" },
+    { "limit_name": "Compute", "limit_value": "10 credits per GB-hour" },
+    { "limit_name": "Web requests", "limit_value": "2 credits per 10,000 requests" },
+    { "limit_name": "Deploy previews", "limit_value": "Unlimited" }
+  ],
+  "source_url": "https://www.netlify.com/pricing/",
+  "last_verified": "2026-07-23",
+  "change_history": [
+    {
+      "date": "2025-09-04",
+      "change": "All new Netlify accounts moved to credit-based pricing plans; the Free plan includes 300 credits/month with a hard limit. Accounts created earlier remain on legacy plans with the option to switch.",
+      "source_url": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/"
+    },
+    {
+      "date": "2026-04-14",
+      "change": "Credit rates updated on credit-based plans: bandwidth changed from 10 to 20 credits per GB, compute from 5 to 10 credits per GB-hour, and web requests from 3 to 2 credits per 10,000; form submissions became free (previously 1 credit each).",
+      "source_url": "https://www.netlify.com/changelog/2026-04-14-pricing-updates-april-2026/"
+    }
+  ],
+  "tags": ["free-tier-active"],
+  "one_liner": "Web platform for deploying sites and serverless functions; the Free plan is credit-based, with deploys, bandwidth, compute, and requests drawing from a 300-credit monthly allowance.",
+  "notes": "The Free plan also includes custom domains with SSL, Netlify Functions, Netlify Database (Postgres), Blob storage, and basic firewall/rate-limiting rules. Netlify docs describe the Free plan as '$0/month, forever, for 300 credits/month with a hard limit and no auto recharge option.'"
+}

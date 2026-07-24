@@ -1,0 +1,20 @@
+{
+  "slug": "gcp-free-tier",
+  "name": "Google Cloud Free Tier",
+  "category": "hosting",
+  "website_url": "https://cloud.google.com/free",
+  "free_tier": [
+    { "limit_name": "New-customer trial credit", "limit_value": "$300 Welcome credit to spend over 90 days" },
+    { "limit_name": "Compute Engine", "limit_value": "1 non-preemptible e2-micro VM/month (us-west1, us-central1, or us-east1) + 30 GB-months standard persistent disk + 1 GB outbound data transfer from North America" },
+    { "limit_name": "Cloud Storage", "limit_value": "5 GB-months regional storage (US regions only), 5,000 Class A + 50,000 Class B operations/month" },
+    { "limit_name": "BigQuery", "limit_value": "1 TiB of querying/month, 10 GiB of storage/month" },
+    { "limit_name": "Cloud Run", "limit_value": "2 million requests/month, 360,000 GB-seconds memory, 180,000 vCPU-seconds" },
+    { "limit_name": "Firestore", "limit_value": "1 GiB storage per project; 50,000 reads, 20,000 writes, 20,000 deletes per day" }
+  ],
+  "source_url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+  "last_verified": "2026-07-23",
+  "change_history": [],
+  "tags": ["free-tier-active", "trial-credits", "always-free"],
+  "one_liner": "Google Cloud's free program: a $300 new-customer trial credit plus always-free monthly usage limits on selected products.",
+  "notes": "Always-free Compute Engine e2-micro usage is limited to three US regions (us-west1, us-central1, us-east1) and always-free Cloud Storage to US regions."
+}
